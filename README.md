@@ -1,0 +1,2 @@
+# Awwal-Assignment-
+Linux commands
